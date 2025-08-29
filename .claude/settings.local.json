@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(py \"Assignment2_Neural_Network.py\")",
+      "Bash(py \"Assignment2_Enhanced_Neural_Network.py\")",
+      "Bash(py \"ExtraCredit_WeightExtraction.py\")",
+      "Bash(py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
